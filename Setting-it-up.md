@@ -2,6 +2,8 @@
 
 1. Build or grab the binary version of the plugin.
 2. Add it to the folder RODA_HOME/config/plugins/ (create it if it does not exist)
+3. Change the `roda-core.properties` file, more info below.
+4. Restart RODA and DBVTK
 
 ## Changes to `RODA_HOME/config/roda-core.properties`
 
