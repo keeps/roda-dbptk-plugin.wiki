@@ -14,7 +14,7 @@ These properties are used to set up integration with the [Database Visualization
 
 Also check the [configuration info](https://github.com/keeps/db-visualization-toolkit/wiki/Configuration) for the DBVTK.
 
-### DIP creation and access parameters
+### DIP creation, access and removal parameters
 
 The following properties should be added/changed on `roda-core.properties`.
 
