@@ -37,4 +37,16 @@ core.plugins.dbptk.visualization.openPort = 9999
 # address should not be reachable from: client
 core.plugins.dbptk.visualization.deleteHostname = 127.0.0.1
 core.plugins.dbptk.visualization.deletePort = 9999
+
+
+# DIP access metadata
+dip.dbptk.openExternalURL: http://{{openHostname}}:{{openPort}}/index.html#database/{{database}}
+
+# DIP removal metadata
+dip.dbptk.deleteExternalURL: http://{{deleteHostname}}:{{deletePort}}/api/v1/manage/database/{{database}}
+dip.dbptk.deleteExternalURL.method: DELETE
+
+# Credentials provided to DBVTK to delete the DIP
+dip.dbptk.credentials.username: admin
+dip.dbptk.credentials.password: roda
 ```
